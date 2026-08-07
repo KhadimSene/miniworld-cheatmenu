@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/">
+    <file>src/images/logo.png</file>
+    <file>README.md</file>
+  </qresource>
+</RCC>
